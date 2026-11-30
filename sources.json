@@ -17,10 +17,10 @@
   },
   "opencode": {
     "hashes": {
-      "aarch64-darwin": "sha256-1ajJ+0sSHr1THZNp17ps6K+RydTVHWaF27TgxyJPpfM=",
-      "aarch64-linux": "sha256-v40Y3ehyJGKTQf85jnbHwXIWubQGr/xyi2waXBNqv5M=",
-      "x86_64-linux": "sha256-RSkSKI+TTRdxvVvQ2GEbo6atw9s6wzM8N/rPNzdwumY="
+      "aarch64-darwin": "sha256-gaerz0WH4tSP+BQgakGun/OTfv7BVetOdNS6A05ngjM=",
+      "aarch64-linux": "sha256-bHOQo5GRewwkGhUwsu+0CsclXZosSd02P1x9yBeK2us=",
+      "x86_64-linux": "sha256-G/UJ6AVbAGk78U0WI/10cSp8bBB1ZeKs84BElE51Ndc="
     },
-    "version": "2.4.2"
+    "version": "2.4.3"
   }
 }
