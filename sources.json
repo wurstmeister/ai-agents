@@ -9,18 +9,18 @@
   },
   "copilot-cli": {
     "hashes": {
-      "aarch64-darwin": "sha256-9zaKKiFCsXSl2cyLQAr/EkAyoDOZ/NGa4DeeyejDyp4=",
-      "aarch64-linux": "sha256-G2H1JJVfSKHdH33V1KUEg9JPIZBOOpXmDfOgvjGO62w=",
-      "x86_64-linux": "sha256-cdaCGnJvLtkRpfrs9fiybpooim0xqNbf6uQEF3w6M9c="
+      "aarch64-darwin": "sha256-ghkPbvCzAgAqMtPtvpNG43kg2jeStU9zmh6wtJ9ya7A=",
+      "aarch64-linux": "sha256-5FWVk74oRviUGHrZYMMRmIFiczB8Oop814AEUu/O1d8=",
+      "x86_64-linux": "sha256-GW6SZeDMNzCMmbkoYkSDO9yC21cihFlbL/CJafp0X84="
     },
-    "version": "1.0.118"
+    "version": "1.0.119"
   },
   "opencode": {
     "hashes": {
-      "aarch64-darwin": "sha256-gaerz0WH4tSP+BQgakGun/OTfv7BVetOdNS6A05ngjM=",
-      "aarch64-linux": "sha256-bHOQo5GRewwkGhUwsu+0CsclXZosSd02P1x9yBeK2us=",
-      "x86_64-linux": "sha256-G/UJ6AVbAGk78U0WI/10cSp8bBB1ZeKs84BElE51Ndc="
+      "aarch64-darwin": "sha256-xiX+SvapNRuA8R7ss5MqWEhL08g91x3+RCj74ycxe3s=",
+      "aarch64-linux": "sha256-2rxi2zMlRaQ6j6F2/v2ZKUUn3fRNiCdypqm1J0MKLpo=",
+      "x86_64-linux": "sha256-xwpDyy+7+XJKq6LH+kcST1r0NPOCCD+rAVCOCO1RyTw="
     },
-    "version": "2.4.3"
+    "version": "2.4.4"
   }
 }
