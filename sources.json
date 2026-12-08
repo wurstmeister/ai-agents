@@ -9,11 +9,11 @@
   },
   "copilot-cli": {
     "hashes": {
-      "aarch64-darwin": "sha256-PxHiLFpebUfglNKuRy84g4haKTJzbYWTK7omcory04E=",
-      "aarch64-linux": "sha256-JmRN51JwY6LUIr2aoyxsSPn10t8n8erJkh6riSnH04M=",
-      "x86_64-linux": "sha256-J6Jp1BvVQ2ocyh+HY87clXxS5c8YWZk3Sp9nkRSg8mc="
+      "aarch64-darwin": "sha256-5TfqoEFWPN5pXZtmxXxK9EAAp6zzYv0HZvuiIalPCwc=",
+      "aarch64-linux": "sha256-ZM0DbBFcGsyypL9SJeLBZWtK/kZVTWkATRKrRrfEXbg=",
+      "x86_64-linux": "sha256-yexSZnQv2gyfC833xou1qMuFeA67y/WBCPIHD9H0feY="
     },
-    "version": "1.0.121"
+    "version": "1.0.122"
   },
   "opencode": {
     "hashes": {
