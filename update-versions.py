@@ -117,10 +117,23 @@ def version_key(v):
 
 def latest_github(repo, tag_pattern):
     pattern = re.compile(rf"^{tag_pattern}$")
+    releases_url = f"https://api.github.com/repos/{repo}/releases"
+    try:
+        latest = json.loads(http_get(f"{releases_url}/latest"))
+    except UpdateError as e:
+        # GitHub returns 404 when the repository has no designated latest release.
+        if not isinstance(e.__cause__, urllib.error.HTTPError) or e.__cause__.code != 404:
+            raise
+    else:
+        tag = latest["tag_name"]
+        match = pattern.fullmatch(tag)
+        if match and not latest["draft"] and not latest["prerelease"]:
+            return match.group(1), tag
+
     best = None
     for page in range(1, 4):
         releases = json.loads(
-            http_get(f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}")
+            http_get(f"{releases_url}?per_page=100&page={page}")
         )
         for rel in releases:
             if rel["draft"] or rel["prerelease"]:
